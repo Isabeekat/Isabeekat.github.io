@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Isabelle Bürger — PhD Researcher</title>
-  <meta name="description" content="PhD researcher in Sustainability Management at the University of St. Gallen, working on biodiversity impact assessment and governance in horticultural supply chains.">
+  <title>Isabelle Bürger — PhD Candidate</title>
+  <meta name="description" content="PhD Candidate in Management at the University of St. Gallen, researching biodiversity impact assessment and governance in horticultural value chains.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,6 @@
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
   <style>
-    /* ── TOKENS ────────────────────────────────────────── */
     :root, [data-theme="light"] {
       --color-bg:              #f6f5f0;
       --color-surface:         #faf9f6;
@@ -22,7 +21,6 @@
       --color-divider:         rgba(40,36,28,0.07);
       --color-text:            #1e1c17;
       --color-text-muted:      #6b6860;
-      --color-text-faint:      #b0ae a9;
       --color-text-faint:      #b0aaa3;
       --color-primary:         #2d6a4f;
       --color-primary-hover:   #1b4d37;
@@ -32,11 +30,8 @@
       --shadow-sm: 0 1px 3px rgba(30,28,23,0.06);
       --shadow-md: 0 4px 16px rgba(30,28,23,0.08);
       --shadow-lg: 0 12px 40px rgba(30,28,23,0.10);
-      --radius-sm: 0.375rem;
-      --radius-md: 0.5rem;
-      --radius-lg: 0.875rem;
-      --radius-xl: 1.25rem;
-      --radius-full: 9999px;
+      --radius-sm: 0.375rem; --radius-md: 0.5rem;
+      --radius-lg: 0.875rem; --radius-xl: 1.25rem; --radius-full: 9999px;
       --font-display: 'Instrument Serif', Georgia, serif;
       --font-body:    'DM Sans', system-ui, sans-serif;
       --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
@@ -45,470 +40,226 @@
       --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
       --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
       --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
-      --text-hero: clamp(2.75rem,  1rem    + 5.5vw,  6rem);
-      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
-      --space-4: 1rem;    --space-5: 1.25rem; --space-6: 1.5rem;
-      --space-8: 2rem;    --space-10: 2.5rem; --space-12: 3rem;
-      --space-16: 4rem;   --space-20: 5rem;   --space-24: 6rem;
-      --content-narrow: 640px;
-      --content-default: 960px;
-      --content-wide: 1160px;
+      --text-hero: clamp(2.5rem,   1rem    + 5vw,    5.5rem);
+      --space-1:0.25rem;--space-2:0.5rem;--space-3:0.75rem;--space-4:1rem;
+      --space-5:1.25rem;--space-6:1.5rem;--space-8:2rem;--space-10:2.5rem;
+      --space-12:3rem;--space-16:4rem;--space-20:5rem;--space-24:6rem;
     }
     [data-theme="dark"] {
-      --color-bg:             #141310;
-      --color-surface:        #1a1916;
-      --color-surface-2:      #1f1e1b;
-      --color-surface-offset: #242320;
-      --color-border:         rgba(220,215,205,0.10);
-      --color-divider:        rgba(220,215,205,0.07);
-      --color-text:           #e0ddd6;
-      --color-text-muted:     #8a8780;
-      --color-text-faint:     #5a5853;
-      --color-primary:        #5aaa84;
-      --color-primary-hover:  #7ec4a0;
-      --color-primary-light:  #1e3a2f;
-      --color-accent:         #c49a72;
-      --color-accent-light:   #3a2d1e;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.2);
-      --shadow-md: 0 4px 16px rgba(0,0,0,0.3);
-      --shadow-lg: 0 12px 40px rgba(0,0,0,0.4);
+      --color-bg:#141310;--color-surface:#1a1916;--color-surface-2:#1f1e1b;
+      --color-surface-offset:#242320;--color-border:rgba(220,215,205,0.10);
+      --color-divider:rgba(220,215,205,0.07);--color-text:#e0ddd6;
+      --color-text-muted:#8a8780;--color-text-faint:#5a5853;
+      --color-primary:#5aaa84;--color-primary-hover:#7ec4a0;
+      --color-primary-light:#1e3a2f;--color-accent:#c49a72;--color-accent-light:#3a2d1e;
+      --shadow-sm:0 1px 3px rgba(0,0,0,0.2);--shadow-md:0 4px 16px rgba(0,0,0,0.3);
+      --shadow-lg:0 12px 40px rgba(0,0,0,0.4);
     }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-font-smoothing:antialiased}
+    body{font-family:var(--font-body);font-size:var(--text-base);color:var(--color-text);background:var(--color-bg);line-height:1.65;min-height:100dvh;transition:background 0.3s,color 0.3s}
+    img{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+    button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
+    h1,h2,h3,h4{font-family:var(--font-display);line-height:1.2;text-wrap:balance}
+    p{text-wrap:pretty}
+    ::selection{background:var(--color-primary-light)}
 
-    /* ── RESET ─────────────────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-font-smoothing: antialiased; }
-    body { font-family: var(--font-body); font-size: var(--text-base); color: var(--color-text); background: var(--color-bg); line-height: 1.65; min-height: 100dvh; transition: background 0.3s, color 0.3s; }
-    img { display: block; max-width: 100%; }
-    a { color: inherit; text-decoration: none; }
-    ul { list-style: none; }
-    button { cursor: pointer; border: none; background: none; font: inherit; color: inherit; }
-    h1,h2,h3,h4 { font-family: var(--font-display); line-height: 1.2; text-wrap: balance; }
-    p { text-wrap: pretty; }
-    ::selection { background: var(--color-primary-light); }
+    .container{max-width:960px;margin-inline:auto;padding-inline:clamp(1rem,5vw,2rem)}
+    .container--wide{max-width:1160px}
+    section{padding-block:clamp(3rem,8vw,6rem)}
 
-    /* ── LAYOUT ────────────────────────────────────────── */
-    .container { max-width: var(--content-default); margin-inline: auto; padding-inline: clamp(var(--space-4), 5vw, var(--space-8)); }
-    .container--wide { max-width: var(--content-wide); }
-    section { padding-block: clamp(var(--space-12), 8vw, var(--space-24)); }
+    /* NAV */
+    nav{position:sticky;top:0;z-index:100;background:color-mix(in oklch,var(--color-bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-divider);transition:background 0.3s}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding-block:1rem}
+    .nav-logo{display:flex;align-items:center;gap:0.75rem;font-family:var(--font-display);font-size:var(--text-lg);font-weight:400;letter-spacing:-0.01em}
+    .nav-links{display:flex;align-items:center;gap:1.5rem}
+    .nav-links a{font-size:var(--text-sm);color:var(--color-text-muted);transition:color 0.2s}
+    .nav-links a:hover{color:var(--color-text)}
+    .nav-links a.active{color:var(--color-primary);font-weight:500}
+    .nav-actions{display:flex;align-items:center;gap:0.75rem}
+    .theme-toggle{width:36px;height:36px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;color:var(--color-text-muted);background:var(--color-surface-offset);transition:color 0.2s,background 0.2s}
+    .theme-toggle:hover{color:var(--color-text)}
+    .nav-mobile-toggle{display:none}
+    .nav-mobile-menu{display:none;flex-direction:column;gap:0.5rem;padding:1rem 0;border-top:1px solid var(--color-divider)}
+    .nav-mobile-menu a{font-size:var(--text-base);color:var(--color-text-muted);padding:0.5rem 0;transition:color 0.2s}
+    .nav-mobile-menu a:hover{color:var(--color-text)}
+    .nav-mobile-menu.open{display:flex}
 
-    /* ── NAV ───────────────────────────────────────────── */
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      background: color-mix(in oklch, var(--color-bg) 90%, transparent);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--color-divider);
-      transition: background 0.3s;
-    }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      padding-block: var(--space-4);
-    }
-    .nav-logo {
-      display: flex; align-items: center; gap: var(--space-3);
-      font-family: var(--font-display); font-size: var(--text-lg);
-      font-weight: 400; letter-spacing: -0.01em;
-    }
-    .nav-logo svg { flex-shrink: 0; }
-    .nav-links { display: flex; align-items: center; gap: var(--space-6); }
-    .nav-links a {
-      font-size: var(--text-sm); color: var(--color-text-muted); font-weight: 400;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--color-text); }
-    .nav-links a.active { color: var(--color-primary); font-weight: 500; }
-    .nav-actions { display: flex; align-items: center; gap: var(--space-3); }
-    .theme-toggle {
-      width: 36px; height: 36px; border-radius: var(--radius-full);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--color-text-muted); background: var(--color-surface-offset);
-      transition: color 0.2s, background 0.2s;
-    }
-    .theme-toggle:hover { color: var(--color-text); background: var(--color-border); }
-    .nav-mobile-toggle { display: none; }
-    .nav-mobile-menu {
-      display: none; flex-direction: column; gap: var(--space-2);
-      padding: var(--space-4) 0; border-top: 1px solid var(--color-divider);
-    }
-    .nav-mobile-menu a {
-      font-size: var(--text-base); color: var(--color-text-muted);
-      padding: var(--space-2) 0; transition: color 0.2s;
-    }
-    .nav-mobile-menu a:hover { color: var(--color-text); }
-    .nav-mobile-menu.open { display: flex; }
+    /* HERO */
+    .hero{padding-block:clamp(4rem,12vw,7rem);background:var(--color-bg)}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,4rem);align-items:center}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:0.5rem;font-size:var(--text-xs);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--color-primary);background:var(--color-primary-light);padding:0.25rem 0.75rem;border-radius:var(--radius-full);margin-bottom:1.25rem}
+    .hero h1{font-size:var(--text-hero);font-weight:400;letter-spacing:-0.02em;margin-bottom:1.25rem;color:var(--color-text)}
+    .hero h1 em{font-style:italic;color:var(--color-primary)}
+    .hero-desc{font-size:var(--text-base);color:var(--color-text-muted);max-width:52ch;line-height:1.75;margin-bottom:2rem}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:0.75rem}
+    .btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.75rem 1.25rem;border-radius:var(--radius-md);font-size:var(--text-sm);font-weight:500;transition:all 0.2s;font-family:var(--font-body)}
+    .btn-primary{background:var(--color-primary);color:#fff;box-shadow:var(--shadow-sm)}
+    .btn-primary:hover{background:var(--color-primary-hover);box-shadow:var(--shadow-md);transform:translateY(-1px)}
+    .btn-secondary{background:var(--color-surface-offset);color:var(--color-text);border:1px solid var(--color-border)}
+    .btn-secondary:hover{background:var(--color-surface-2);box-shadow:var(--shadow-sm);transform:translateY(-1px)}
+    .btn-ghost{color:var(--color-primary)}
+    .btn-ghost:hover{background:var(--color-primary-light)}
 
-    /* ── HERO ──────────────────────────────────────────── */
-    .hero {
-      padding-block: clamp(var(--space-16), 12vw, var(--space-24));
-      background: var(--color-bg);
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: clamp(var(--space-8), 6vw, var(--space-16));
-      align-items: center;
-    }
-    .hero-eyebrow {
-      display: inline-flex; align-items: center; gap: var(--space-2);
-      font-size: var(--text-xs); font-weight: 500; letter-spacing: 0.08em;
-      text-transform: uppercase; color: var(--color-primary);
-      background: var(--color-primary-light);
-      padding: var(--space-1) var(--space-3);
-      border-radius: var(--radius-full); margin-bottom: var(--space-5);
-    }
-    .hero h1 {
-      font-size: var(--text-hero); font-weight: 400;
-      letter-spacing: -0.02em; margin-bottom: var(--space-5);
-      color: var(--color-text);
-    }
-    .hero h1 em { font-style: italic; color: var(--color-primary); }
-    .hero-desc {
-      font-size: var(--text-base); color: var(--color-text-muted);
-      max-width: 52ch; line-height: 1.75; margin-bottom: var(--space-8);
-    }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
-    .btn {
-      display: inline-flex; align-items: center; gap: var(--space-2);
-      padding: var(--space-3) var(--space-5); border-radius: var(--radius-md);
-      font-size: var(--text-sm); font-weight: 500; transition: all 0.2s;
-      font-family: var(--font-body);
-    }
-    .btn-primary {
-      background: var(--color-primary); color: #fff;
-      box-shadow: var(--shadow-sm);
-    }
-    .btn-primary:hover { background: var(--color-primary-hover); box-shadow: var(--shadow-md); transform: translateY(-1px); }
-    .btn-secondary {
-      background: var(--color-surface-offset); color: var(--color-text);
-      border: 1px solid var(--color-border);
-    }
-    .btn-secondary:hover { background: var(--color-surface-2); box-shadow: var(--shadow-sm); transform: translateY(-1px); }
-    .btn-ghost { color: var(--color-primary); }
-    .btn-ghost:hover { background: var(--color-primary-light); }
+    .hero-photo-wrap{position:relative;display:flex;justify-content:center}
+    .hero-photo{width:clamp(240px,38vw,380px);aspect-ratio:4/5;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg);position:relative;background:var(--color-surface-offset)}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+    .hero-photo-decoration{position:absolute;bottom:-1rem;right:-1rem;width:100px;height:100px;background:var(--color-primary-light);border-radius:var(--radius-lg);z-index:-1}
+    .hero-tags{position:absolute;bottom:1rem;left:1rem;display:flex;flex-direction:column;gap:0.5rem}
+    .hero-tag{display:inline-flex;align-items:center;gap:0.5rem;background:color-mix(in oklch,var(--color-surface-2) 92%,transparent);backdrop-filter:blur(8px);border:1px solid var(--color-border);border-radius:var(--radius-full);padding:0.25rem 0.75rem;font-size:var(--text-xs);color:var(--color-text-muted);box-shadow:var(--shadow-sm)}
 
-    .hero-photo-wrap {
-      position: relative; display: flex; justify-content: center;
-    }
-    .hero-photo {
-      width: clamp(240px, 38vw, 380px);
-      aspect-ratio: 4/5;
-      border-radius: var(--radius-xl);
-      background: var(--color-surface-offset);
-      overflow: hidden;
-      box-shadow: var(--shadow-lg);
-      position: relative;
-    }
-    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
-    .hero-photo-placeholder {
-      width: 100%; height: 100%;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      gap: var(--space-3); color: var(--color-text-faint);
-      font-size: var(--text-sm); text-align: center; padding: var(--space-6);
-    }
-    .hero-photo-decoration {
-      position: absolute; bottom: -var(--space-4); right: -var(--space-4);
-      width: 120px; height: 120px;
-      background: var(--color-primary-light);
-      border-radius: var(--radius-lg);
-      z-index: -1;
-    }
-    .hero-tags {
-      position: absolute; bottom: var(--space-4); left: var(--space-4);
-      display: flex; flex-direction: column; gap: var(--space-2);
-    }
-    .hero-tag {
-      display: inline-flex; align-items: center; gap: var(--space-2);
-      background: color-mix(in oklch, var(--color-surface-2) 92%, transparent);
-      backdrop-filter: blur(8px);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-full);
-      padding: var(--space-1) var(--space-3);
-      font-size: var(--text-xs); color: var(--color-text-muted);
-      box-shadow: var(--shadow-sm);
-    }
+    /* SECTION HEADER */
+    .section-label{font-size:var(--text-xs);font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--color-primary);margin-bottom:0.75rem}
+    .section-title{font-size:var(--text-2xl);font-weight:400;margin-bottom:1rem;letter-spacing:-0.02em}
+    .section-subtitle{font-size:var(--text-base);color:var(--color-text-muted);max-width:56ch;line-height:1.75;margin-bottom:2.5rem}
 
-    /* ── SECTION HEADER ────────────────────────────────── */
-    .section-label {
-      font-size: var(--text-xs); font-weight: 500; letter-spacing: 0.08em;
-      text-transform: uppercase; color: var(--color-primary);
-      margin-bottom: var(--space-3);
-    }
-    .section-title {
-      font-size: var(--text-2xl); font-weight: 400; margin-bottom: var(--space-4);
-      letter-spacing: -0.02em;
-    }
-    .section-subtitle {
-      font-size: var(--text-base); color: var(--color-text-muted);
-      max-width: 56ch; line-height: 1.75; margin-bottom: var(--space-10);
-    }
+    /* RESEARCH */
+    .research{background:var(--color-surface)}
+    .research-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:1.25rem}
+    .research-card{background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:1.5rem;transition:box-shadow 0.2s,transform 0.2s}
+    .research-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+    .research-card-icon{width:40px;height:40px;background:var(--color-primary-light);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--color-primary);margin-bottom:1rem}
+    .research-card h3{font-family:var(--font-display);font-size:var(--text-lg);font-weight:400;margin-bottom:0.5rem}
+    .research-card p{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.7}
 
-    /* ── RESEARCH ──────────────────────────────────────── */
-    .research { background: var(--color-surface); }
-    .research-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px,100%), 1fr));
-      gap: var(--space-5);
-    }
-    .research-card {
-      background: var(--color-surface-2);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      padding: var(--space-6);
-      transition: box-shadow 0.2s, transform 0.2s;
-    }
-    .research-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
-    .research-card-icon {
-      width: 40px; height: 40px;
-      background: var(--color-primary-light);
-      border-radius: var(--radius-md);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--color-primary); margin-bottom: var(--space-4);
-    }
-    .research-card h3 {
-      font-family: var(--font-display); font-size: var(--text-lg);
-      font-weight: 400; margin-bottom: var(--space-2);
-    }
-    .research-card p {
-      font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.7;
-    }
+    /* ABOUT */
+    .about-grid{display:grid;grid-template-columns:3fr 2fr;gap:clamp(2rem,6vw,4rem);align-items:start}
+    .about-text p{font-size:var(--text-base);color:var(--color-text-muted);line-height:1.8;margin-bottom:1.25rem;max-width:68ch}
+    .about-text p:last-child{margin-bottom:0}
+    .about-text strong{color:var(--color-text);font-weight:500}
+    .about-sidebar{display:flex;flex-direction:column;gap:1.25rem}
+    .info-card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:1.25rem}
+    .info-card h4{font-family:var(--font-body);font-size:var(--text-xs);font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--color-text-muted);margin-bottom:1rem}
+    .info-list{display:flex;flex-direction:column;gap:0.75rem}
+    .info-item{display:flex;align-items:flex-start;gap:0.75rem;font-size:var(--text-sm);color:var(--color-text-muted)}
+    .info-item-icon{color:var(--color-primary);flex-shrink:0;margin-top:2px}
+    .info-item strong{color:var(--color-text);display:block;font-weight:500;margin-bottom:1px}
+    .tag-cloud{display:flex;flex-wrap:wrap;gap:0.5rem}
+    .tag{font-size:var(--text-xs);background:var(--color-surface-offset);border:1px solid var(--color-border);border-radius:var(--radius-full);padding:0.25rem 0.75rem;color:var(--color-text-muted)}
 
-    /* ── ABOUT ─────────────────────────────────────────── */
-    .about-grid {
-      display: grid; grid-template-columns: 3fr 2fr;
-      gap: clamp(var(--space-8), 6vw, var(--space-16));
-      align-items: start;
-    }
-    .about-text p {
-      font-size: var(--text-base); color: var(--color-text-muted);
-      line-height: 1.8; margin-bottom: var(--space-5); max-width: 68ch;
-    }
-    .about-text p:last-child { margin-bottom: 0; }
-    .about-text strong { color: var(--color-text); font-weight: 500; }
-    .about-sidebar { display: flex; flex-direction: column; gap: var(--space-5); }
-    .info-card {
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg); padding: var(--space-5);
-    }
-    .info-card h4 {
-      font-family: var(--font-body); font-size: var(--text-xs);
-      font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase;
-      color: var(--color-text-muted); margin-bottom: var(--space-4);
-    }
-    .info-list { display: flex; flex-direction: column; gap: var(--space-3); }
-    .info-item {
-      display: flex; align-items: flex-start; gap: var(--space-3);
-      font-size: var(--text-sm); color: var(--color-text-muted);
-    }
-    .info-item-icon { color: var(--color-primary); flex-shrink: 0; margin-top: 2px; }
-    .info-item strong { color: var(--color-text); display: block; font-weight: 500; margin-bottom: 1px; }
-    .tag-cloud { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-    .tag {
-      font-size: var(--text-xs); background: var(--color-surface-offset);
-      border: 1px solid var(--color-border); border-radius: var(--radius-full);
-      padding: var(--space-1) var(--space-3); color: var(--color-text-muted);
-    }
+    /* PUBLICATIONS */
+    .publications{background:var(--color-surface)}
+    .pub-list{display:flex;flex-direction:column;gap:1rem}
+    .pub-card{background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:1.5rem;display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:start;transition:box-shadow 0.2s}
+    .pub-card:hover{box-shadow:var(--shadow-md)}
+    .pub-year{font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-primary);opacity:0.5;line-height:1;min-width:3.5rem;text-align:center;padding-top:3px}
+    .pub-content h3{font-family:var(--font-display);font-size:var(--text-lg);font-weight:400;margin-bottom:0.5rem;line-height:1.35}
+    .pub-meta{font-size:var(--text-sm);color:var(--color-text-muted);margin-bottom:0.75rem}
+    .pub-meta em{font-style:italic}
+    .pub-tags{display:flex;flex-wrap:wrap;gap:0.5rem}
+    .pub-tag{font-size:var(--text-xs);padding:2px 0.75rem;border-radius:var(--radius-full);font-weight:500}
+    .pub-tag--green{background:var(--color-primary-light);color:var(--color-primary)}
+    .pub-tag--brown{background:var(--color-accent-light);color:var(--color-accent)}
+    .pub-tag--gray{background:var(--color-surface-offset);color:var(--color-text-muted)}
 
-    /* ── PUBLICATIONS ──────────────────────────────────── */
-    .publications { background: var(--color-surface); }
-    .pub-list { display: flex; flex-direction: column; gap: var(--space-4); }
-    .pub-card {
-      background: var(--color-surface-2);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg);
-      padding: var(--space-6);
-      display: grid; grid-template-columns: auto 1fr; gap: var(--space-5);
-      align-items: start;
-      transition: box-shadow 0.2s;
-    }
-    .pub-card:hover { box-shadow: var(--shadow-md); }
-    .pub-year {
-      font-family: var(--font-display); font-size: var(--text-xl);
-      color: var(--color-primary); opacity: 0.5; line-height: 1;
-      min-width: 3.5rem; text-align: center; padding-top: 3px;
-    }
-    .pub-content h3 {
-      font-family: var(--font-display); font-size: var(--text-lg);
-      font-weight: 400; margin-bottom: var(--space-2); line-height: 1.35;
-    }
-    .pub-meta {
-      font-size: var(--text-sm); color: var(--color-text-muted);
-      margin-bottom: var(--space-3);
-    }
-    .pub-meta em { font-style: italic; }
-    .pub-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-    .pub-tag {
-      font-size: var(--text-xs); padding: 2px var(--space-3);
-      border-radius: var(--radius-full); font-weight: 500;
-    }
-    .pub-tag--green { background: var(--color-primary-light); color: var(--color-primary); }
-    .pub-tag--brown { background: var(--color-accent-light); color: var(--color-accent); }
-    .pub-tag--gray  { background: var(--color-surface-offset); color: var(--color-text-muted); }
+    /* TEACHING */
+    .teaching{background:var(--color-bg)}
+    .teaching-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1.25rem}
+    .teaching-level{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden}
+    .teaching-level-header{padding:1rem 1.5rem;background:var(--color-surface-offset);border-bottom:1px solid var(--color-border);display:flex;align-items:center;gap:0.75rem}
+    .teaching-level-header h3{font-family:var(--font-body);font-size:var(--text-xs);font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--color-text-muted)}
+    .teaching-courses{display:flex;flex-direction:column}
+    .teaching-course{padding:1rem 1.5rem;border-bottom:1px solid var(--color-divider)}
+    .teaching-course:last-child{border-bottom:none}
+    .teaching-course h4{font-family:var(--font-display);font-size:var(--text-base);font-weight:400;margin-bottom:0.25rem}
+    .teaching-course-meta{font-size:var(--text-xs);color:var(--color-text-faint)}
+    .teaching-course-role{font-size:var(--text-xs);color:var(--color-primary);font-weight:500;margin-bottom:0.25rem}
 
-    /* ── WRITING / BLOG ────────────────────────────────── */
-    .writing-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px,100%), 1fr));
-      gap: var(--space-5);
-    }
-    .writing-card {
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-lg); overflow: hidden;
-      display: flex; flex-direction: column;
-      transition: box-shadow 0.2s, transform 0.2s;
-    }
-    .writing-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
-    .writing-card-header {
-      height: 140px; background: var(--color-surface-offset);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--color-text-faint); font-size: 2.5rem;
-    }
-    .writing-card-body { padding: var(--space-5); flex: 1; display: flex; flex-direction: column; }
-    .writing-card-cat {
-      font-size: var(--text-xs); font-weight: 500; letter-spacing: 0.06em;
-      text-transform: uppercase; color: var(--color-primary); margin-bottom: var(--space-2);
-    }
-    .writing-card h3 {
-      font-family: var(--font-display); font-size: var(--text-lg);
-      font-weight: 400; margin-bottom: var(--space-2); line-height: 1.35;
-    }
-    .writing-card p {
-      font-size: var(--text-sm); color: var(--color-text-muted);
-      line-height: 1.7; flex: 1; margin-bottom: var(--space-4);
-    }
-    .writing-card-footer {
-      display: flex; align-items: center; justify-content: space-between;
-      font-size: var(--text-xs); color: var(--color-text-faint);
-      border-top: 1px solid var(--color-divider); padding-top: var(--space-3); margin-top: auto;
-    }
-    .writing-card-footer a { color: var(--color-primary); font-weight: 500; font-size: var(--text-xs); }
+    /* PRESENTATIONS */
+    .presentations{background:var(--color-surface)}
+    .pres-list{display:flex;flex-direction:column;gap:0.75rem}
+    .pres-item{background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:1.25rem 1.5rem;display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:start}
+    .pres-date{font-size:var(--text-xs);color:var(--color-text-faint);min-width:3.5rem;padding-top:3px;text-align:center;line-height:1.4}
+    .pres-date strong{display:block;font-size:var(--text-sm);color:var(--color-primary);font-weight:600}
+    .pres-content h3{font-family:var(--font-display);font-size:var(--text-base);font-weight:400;line-height:1.4;margin-bottom:0.25rem}
+    .pres-content p{font-size:var(--text-sm);color:var(--color-text-muted)}
+    .pres-tag{display:inline-flex;font-size:var(--text-xs);padding:1px 0.6rem;border-radius:var(--radius-full);font-weight:500;margin-top:0.5rem}
+    .pres-tag--conf{background:var(--color-primary-light);color:var(--color-primary)}
+    .pres-tag--inv{background:var(--color-accent-light);color:var(--color-accent)}
 
-    /* ── OPEN SOURCE ───────────────────────────────────── */
-    .opensource { background: var(--color-surface); }
-    .os-card {
-      background: var(--color-surface-2);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-xl);
-      padding: clamp(var(--space-8), 5vw, var(--space-12));
-      display: grid; grid-template-columns: 1fr auto;
-      gap: var(--space-8); align-items: center;
-    }
-    .os-card h3 {
-      font-size: var(--text-xl); font-weight: 400; margin-bottom: var(--space-3);
-    }
-    .os-card p {
-      font-size: var(--text-base); color: var(--color-text-muted);
-      line-height: 1.75; max-width: 60ch; margin-bottom: var(--space-5);
-    }
-    .os-stats { display: flex; gap: var(--space-6); }
-    .os-stat { text-align: center; }
-    .os-stat-n {
-      font-family: var(--font-display); font-size: var(--text-xl);
-      color: var(--color-primary); display: block;
-    }
-    .os-stat-label { font-size: var(--text-xs); color: var(--color-text-faint); }
+    /* WRITING */
+    .writing-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1.25rem}
+    .writing-card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow 0.2s,transform 0.2s}
+    .writing-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+    .writing-card-header{height:120px;background:var(--color-surface-offset);display:flex;align-items:center;justify-content:center;font-size:2.5rem}
+    .writing-card-body{padding:1.25rem;flex:1;display:flex;flex-direction:column}
+    .writing-card-cat{font-size:var(--text-xs);font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--color-primary);margin-bottom:0.5rem}
+    .writing-card h3{font-family:var(--font-display);font-size:var(--text-lg);font-weight:400;margin-bottom:0.5rem;line-height:1.35}
+    .writing-card p{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.7;flex:1;margin-bottom:1rem}
+    .writing-card-footer{display:flex;align-items:center;justify-content:space-between;font-size:var(--text-xs);color:var(--color-text-faint);border-top:1px solid var(--color-divider);padding-top:0.75rem;margin-top:auto}
+    .writing-card-footer a{color:var(--color-primary);font-weight:500}
 
-    /* ── CONTACT ───────────────────────────────────────── */
-    .contact-inner {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: clamp(var(--space-8), 6vw, var(--space-16)); align-items: start;
-    }
-    .contact-text h2 { font-size: var(--text-2xl); font-weight: 400; margin-bottom: var(--space-4); }
-    .contact-text p { font-size: var(--text-base); color: var(--color-text-muted); line-height: 1.75; max-width: 48ch; }
-    .contact-links { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-6); }
-    .contact-link {
-      display: flex; align-items: center; gap: var(--space-3);
-      font-size: var(--text-sm); color: var(--color-text-muted);
-      padding: var(--space-3) var(--space-4);
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-md);
-      transition: all 0.2s;
-    }
-    .contact-link:hover {
-      background: var(--color-surface-2); box-shadow: var(--shadow-sm);
-      color: var(--color-text); transform: translateX(4px);
-    }
-    .contact-link-icon { color: var(--color-primary); }
-    .contact-form { display: flex; flex-direction: column; gap: var(--space-4); }
-    .form-group { display: flex; flex-direction: column; gap: var(--space-2); }
-    .form-group label { font-size: var(--text-sm); font-weight: 500; color: var(--color-text-muted); }
-    .form-group input, .form-group textarea {
-      font-family: var(--font-body); font-size: var(--text-sm);
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      border-radius: var(--radius-md);
-      padding: var(--space-3) var(--space-4);
-      color: var(--color-text);
-      transition: border-color 0.2s, box-shadow 0.2s;
-      resize: vertical;
-    }
-    .form-group input:focus, .form-group textarea:focus {
-      outline: none;
-      border-color: var(--color-primary);
-      box-shadow: 0 0 0 3px color-mix(in oklch, var(--color-primary) 15%, transparent);
-    }
-    .form-group textarea { min-height: 140px; }
+    /* OPEN SOURCE */
+    .opensource{background:var(--color-surface)}
+    .os-card{background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:clamp(2rem,5vw,3rem);display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center}
+    .os-card h3{font-size:var(--text-xl);font-weight:400;margin-bottom:0.75rem}
+    .os-card p{font-size:var(--text-base);color:var(--color-text-muted);line-height:1.75;max-width:60ch;margin-bottom:1.25rem}
+    .os-stats{display:flex;gap:1.5rem}
+    .os-stat{text-align:center}
+    .os-stat-n{font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-primary);display:block}
+    .os-stat-label{font-size:var(--text-xs);color:var(--color-text-faint)}
 
-    /* ── FOOTER ────────────────────────────────────────── */
-    footer {
-      border-top: 1px solid var(--color-divider);
-      background: var(--color-surface);
-      padding-block: var(--space-8);
-    }
-    .footer-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: var(--space-4); flex-wrap: wrap;
-    }
-    .footer-logo { font-family: var(--font-display); font-size: var(--text-base); }
-    .footer-links { display: flex; gap: var(--space-5); }
-    .footer-links a { font-size: var(--text-sm); color: var(--color-text-muted); transition: color 0.2s; }
-    .footer-links a:hover { color: var(--color-text); }
-    .footer-copy { font-size: var(--text-xs); color: var(--color-text-faint); }
+    /* CONTACT */
+    .contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,4rem);align-items:start}
+    .contact-text h2{font-size:var(--text-2xl);font-weight:400;margin-bottom:1rem}
+    .contact-text p{font-size:var(--text-base);color:var(--color-text-muted);line-height:1.75;max-width:48ch}
+    .contact-links{display:flex;flex-direction:column;gap:0.75rem;margin-top:1.5rem}
+    .contact-link{display:flex;align-items:center;gap:0.75rem;font-size:var(--text-sm);color:var(--color-text-muted);padding:0.75rem 1rem;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);transition:all 0.2s}
+    .contact-link:hover{background:var(--color-surface-2);box-shadow:var(--shadow-sm);color:var(--color-text);transform:translateX(4px)}
+    .contact-link-icon{color:var(--color-primary)}
+    .contact-form{display:flex;flex-direction:column;gap:1rem}
+    .form-group{display:flex;flex-direction:column;gap:0.5rem}
+    .form-group label{font-size:var(--text-sm);font-weight:500;color:var(--color-text-muted)}
+    .form-group input,.form-group textarea{font-family:var(--font-body);font-size:var(--text-sm);background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.75rem 1rem;color:var(--color-text);transition:border-color 0.2s,box-shadow 0.2s;resize:vertical}
+    .form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--color-primary);box-shadow:0 0 0 3px color-mix(in oklch,var(--color-primary) 15%,transparent)}
+    .form-group textarea{min-height:130px}
 
-    /* ── DIVIDER ───────────────────────────────────────── */
-    .section-divider {
-      height: 1px; background: var(--color-divider);
-      max-width: var(--content-default); margin-inline: auto;
-    }
+    /* FOOTER */
+    footer{border-top:1px solid var(--color-divider);background:var(--color-surface);padding-block:2rem}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .footer-logo{font-family:var(--font-display);font-size:var(--text-base)}
+    .footer-links{display:flex;gap:1.25rem}
+    .footer-links a{font-size:var(--text-sm);color:var(--color-text-muted);transition:color 0.2s}
+    .footer-links a:hover{color:var(--color-text)}
+    .footer-copy{font-size:var(--text-xs);color:var(--color-text-faint)}
 
-    /* ── RESPONSIVE ────────────────────────────────────── */
-    @media (max-width: 768px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .hero-photo-wrap { order: -1; }
-      .hero-photo { width: clamp(200px, 70vw, 300px); }
-      .about-grid { grid-template-columns: 1fr; }
-      .contact-inner { grid-template-columns: 1fr; }
-      .os-card { grid-template-columns: 1fr; }
-      .os-stats { justify-content: flex-start; }
-      .nav-links { display: none; }
-      .nav-mobile-toggle { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--radius-full); background: var(--color-surface-offset); color: var(--color-text-muted); }
-      .footer-inner { flex-direction: column; text-align: center; }
-      .footer-links { justify-content: center; }
-      .pub-card { grid-template-columns: 1fr; }
-      .pub-year { font-size: var(--text-base); text-align: left; }
-    }
+    .section-divider{height:1px;background:var(--color-divider);max-width:960px;margin-inline:auto}
 
-    /* ── SCROLL REVEAL ─────────────────────────────────── */
-    .reveal {
-      opacity: 0; transform: translateY(20px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
+    /* REVEAL */
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .reveal-delay-1{transition-delay:0.1s}
+    .reveal-delay-2{transition-delay:0.2s}
+    .reveal-delay-3{transition-delay:0.3s}
+    @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      .hero-grid{grid-template-columns:1fr}
+      .hero-photo-wrap{order:-1}
+      .hero-photo{width:clamp(200px,70vw,300px)}
+      .about-grid{grid-template-columns:1fr}
+      .contact-inner{grid-template-columns:1fr}
+      .os-card{grid-template-columns:1fr}
+      .os-stats{justify-content:flex-start}
+      .nav-links{display:none}
+      .nav-mobile-toggle{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--radius-full);background:var(--color-surface-offset);color:var(--color-text-muted)}
+      .footer-inner{flex-direction:column;text-align:center}
+      .footer-links{justify-content:center}
+      .pub-card,.pres-item{grid-template-columns:1fr}
+      .pub-year,.pres-date{text-align:left;font-size:var(--text-sm)}
     }
   </style>
 </head>
 <body>
 
-  <!-- ── NAV ── -->
+  <!-- NAV -->
   <nav>
     <div class="container nav-inner">
       <a href="#" class="nav-logo">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-label="IB monogram">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
           <rect width="28" height="28" rx="7" fill="var(--color-primary)"/>
           <text x="5" y="21" font-family="Georgia,serif" font-size="17" fill="white" font-style="italic">IB</text>
         </svg>
@@ -518,6 +269,7 @@
         <li><a href="#research">Research</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
         <li><a href="#writing">Writing</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -535,26 +287,25 @@
         <a href="#research">Research</a>
         <a href="#about">About</a>
         <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching</a>
         <a href="#writing">Writing</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </nav>
 
-  <!-- ── HERO ── -->
+  <!-- HERO -->
   <section class="hero" id="home">
     <div class="container">
       <div class="hero-grid">
         <div class="hero-content">
           <div class="hero-eyebrow">
             <i data-lucide="leaf" width="12" height="12"></i>
-            PhD Researcher · University of St. Gallen
+            PhD Candidate &middot; University of St. Gallen
           </div>
-          <h1>Biodiversity,<br><em>Governance</em><br>&amp; Supply Chains</h1>
+          <h1>Biodiversity,<br><em>Governance,</em><br>and Value Chains</h1>
           <p class="hero-desc">
-            I study how governance structures in horticultural supply chains
-            shape biodiversity outcomes — bridging transaction cost economics,
-            global value chain theory, and sustainability management.
+            Researcher, fieldworker, and interdisciplinary thinker based in Z&uuml;rich. I work on the governance structures that connect supermarket shelves to Andalusian farmland &mdash; and on what those structures mean for biodiversity.
           </p>
           <div class="hero-actions">
             <a href="#research" class="btn btn-primary">
@@ -565,27 +316,23 @@
               <i data-lucide="file-text" width="16" height="16"></i>
               Publications
             </a>
-            <a href="cv.pdf" class="btn btn-ghost" target="_blank">
+            <a href="20260130_CV_IKAB_Final.pdf" class="btn btn-ghost" target="_blank">
               <i data-lucide="download" width="16" height="16"></i>
               CV
             </a>
           </div>
         </div>
-
         <div class="hero-photo-wrap reveal">
           <div class="hero-photo">
-            <div class="hero-photo-placeholder">
-              <i data-lucide="user" width="48" height="48"></i>
-              <span>Add your photo here</span>
-            </div>
+            <img src="profile.jpg" alt="Isabelle B&uuml;rger" onerror="this.parentElement.innerHTML='<div style=&quot;width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--color-text-faint);flex-direction:column;gap:1rem;&quot;><svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;48&quot; height=&quot;48&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot;><path d=&quot;M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2&quot;/><circle cx=&quot;12&quot; cy=&quot;7&quot; r=&quot;4&quot;/></svg><span style=&quot;font-size:0.8rem;&quot;>Add profile.jpg</span></div>'">
             <div class="hero-tags">
               <span class="hero-tag">
                 <i data-lucide="map-pin" width="10" height="10"></i>
-                Zürich, Switzerland
+                Z&uuml;rich, Switzerland
               </span>
               <span class="hero-tag">
                 <i data-lucide="graduation-cap" width="10" height="10"></i>
-                PMA Program, HSG
+                RISE, HSG
               </span>
             </div>
           </div>
@@ -595,58 +342,44 @@
     </div>
   </section>
 
-  <!-- ── RESEARCH ── -->
+  <!-- RESEARCH -->
   <section class="research" id="research">
     <div class="container">
       <p class="section-label reveal">Research Focus</p>
       <h2 class="section-title reveal">What I Work On</h2>
       <p class="section-subtitle reveal">
-        My PhD investigates the intersection of governance, biodiversity, and
-        intensive agriculture — asking how supply chain structures create or
-        foreclose pathways to sustainability.
+        My PhD investigates how governance structures in horticultural value chains shape biodiversity outcomes &mdash; bringing together new institutional economics, global value chain theory, and agroecology.
       </p>
       <div class="research-grid">
         <div class="research-card reveal reveal-delay-1">
-          <div class="research-card-icon">
-            <i data-lucide="leaf" width="20" height="20"></i>
-          </div>
+          <div class="research-card-icon"><i data-lucide="leaf" width="20" height="20"></i></div>
           <h3>Biodiversity Impact Assessment</h3>
-          <p>Developing frameworks for assessing and attributing biodiversity impacts in intensive horticultural production systems, with a focus on southern Spain.</p>
+          <p>Developing frameworks for assessing and attributing biodiversity impacts in intensive horticultural production systems, with empirical focus on Mediterranean agriculture in southern Spain.</p>
         </div>
         <div class="research-card reveal reveal-delay-2">
-          <div class="research-card-icon">
-            <i data-lucide="link" width="20" height="20"></i>
-          </div>
-          <h3>Supply Chain Governance</h3>
-          <p>Applying transaction cost economics and global value chain theory to understand how governance structures in agri-food chains shape environmental outcomes.</p>
+          <div class="research-card-icon"><i data-lucide="link" width="20" height="20"></i></div>
+          <h3>Value Chain Governance</h3>
+          <p>Applying transaction cost economics and global value chain theory to understand how governance structures in agri-food value chains enable or constrain environmental upgrading.</p>
         </div>
         <div class="research-card reveal reveal-delay-3">
-          <div class="research-card-icon">
-            <i data-lucide="shield-check" width="20" height="20"></i>
-          </div>
-          <h3>Corporate Biodiversity Risk</h3>
-          <p>Examining how firms assess, disclose, and manage nature-related financial risks — connecting TNFD frameworks to real production system realities.</p>
+          <div class="research-card-icon"><i data-lucide="network" width="20" height="20"></i></div>
+          <h3>Multi-Stakeholder Initiatives</h3>
+          <p>Examining how private sustainability standards and multi-stakeholder initiatives mediate access to environmental upgrading for berry producers in Andalusia&apos;s export horticulture sector.</p>
         </div>
         <div class="research-card reveal reveal-delay-1">
-          <div class="research-card-icon">
-            <i data-lucide="map" width="20" height="20"></i>
-          </div>
-          <h3>Geospatial Analysis</h3>
-          <p>Using GIS and spatial methods to map agricultural intensity, biodiversity sensitivity, and the landscape context of supply chain relationships.</p>
+          <div class="research-card-icon"><i data-lucide="map" width="20" height="20"></i></div>
+          <h3>Geospatial Methods</h3>
+          <p>Using GIS and spatial analysis to map agricultural intensity, biodiversity sensitivity, and the landscape context of value chain relationships in Mediterranean production regions.</p>
         </div>
         <div class="research-card reveal reveal-delay-2">
-          <div class="research-card-icon">
-            <i data-lucide="sprout" width="20" height="20"></i>
-          </div>
-          <h3>Horticulture &amp; Agri-Food Systems</h3>
-          <p>Empirically grounded in the horticultural production systems of Andalusia — strawberries, olives, citrus — as windows into global sustainability governance challenges.</p>
+          <div class="research-card-icon"><i data-lucide="sprout" width="20" height="20"></i></div>
+          <h3>Agroecology &amp; Agri-Food Systems</h3>
+          <p>Grounded in agroecological thinking and agri-food systems research &mdash; bringing environmental and agricultural science into dialogue with management theory.</p>
         </div>
         <div class="research-card reveal reveal-delay-3">
-          <div class="research-card-icon">
-            <i data-lucide="building-2" width="20" height="20"></i>
-          </div>
-          <h3>Sustainability Management</h3>
-          <p>Situated within the PMA program at HSG, my work engages with how management theory can be extended to account for ecological actors and non-market governance.</p>
+          <div class="research-card-icon"><i data-lucide="building-2" width="20" height="20"></i></div>
+          <h3>New Institutional Economics</h3>
+          <p>Transaction cost economics forms my management theory home, extended toward ecological contexts to analyze how governance mechanisms internalize environmental externalities.</p>
         </div>
       </div>
     </div>
@@ -654,7 +387,7 @@
 
   <div class="section-divider"></div>
 
-  <!-- ── ABOUT ── -->
+  <!-- ABOUT -->
   <section id="about">
     <div class="container">
       <div class="about-grid">
@@ -662,74 +395,75 @@
           <p class="section-label reveal">About</p>
           <h2 class="section-title reveal">Background</h2>
           <p class="reveal">
-            I am a PhD researcher in the <strong>PMA (Business Innovation) program</strong>
-            at the University of St. Gallen (HSG), working on biodiversity impact assessment
-            and risk management in intensive horticultural production systems. My research
-            bridges sustainability management, global value chain theory, and transaction cost
-            economics to understand how supply chain governance shapes environmental outcomes.
+            I am a research associate at the <strong>Institute for Responsible Innovation, Sustainability and Energy (RISE)</strong> and a doctoral candidate in the PMA (Business Administration) program at the <strong>University of St. Gallen (HSG)</strong>, supervised by <strong>Professor Dr. Judith Walls</strong> at the Chair of Sustainability Management. My research centers on biodiversity impact assessment and risk management in intensive horticultural production systems &mdash; bringing together theories from new institutional economics and concepts from agroecology to understand how value chain governance shapes environmental outcomes in land-intensive business operations.
           </p>
           <p class="reveal">
-            Before starting my PhD, I completed a master's thesis on
-            <strong>environmental governance in the Berries of Huelva value chain</strong>,
-            examining how private sustainability standards and buyer-driven governance
-            structures mediate access to environmental upgrading for smallholder producers
-            in southern Spain. This work forms the foundation of my first PhD paper.
+            Before starting my PhD, I completed a master&apos;s degree in <strong>Economic Geography and Agroecology</strong> through a joint program at ETH Zurich and the University of Zurich. For my master&apos;s thesis, I partnered with a praxis partner to investigate environmental governance in the strawberry value chain between Spain and Switzerland &mdash; examining how private sustainability standards, multi-stakeholder initiatives, and buyer-driven governance structures shape access to environmental upgrading for berry producers in Andalusia. This work is currently being developed into a journal article.
           </p>
           <p class="reveal">
-            I bring an interdisciplinary academic background and hands-on research experience,
-            including farm fieldwork in Catalonia and Andalusia. I work in English, German,
-            Spanish, and French, and I am based in <strong>Zürich, Switzerland</strong>.
+            I bring an interdisciplinary academic background and hands-on field experience, including farmwork with animals and vegetables in Catalonia and the United States. I work in English, German, Catalan, Spanish, and French, and am based in <strong>Z&uuml;rich, Switzerland</strong>.
           </p>
-          <div class="reveal" style="margin-top: var(--space-6);">
-            <a href="#contact" class="btn btn-primary" style="display:inline-flex;">
-              Get in touch
-              <i data-lucide="arrow-right" width="16" height="16"></i>
+          <div class="reveal" style="margin-top:1.5rem">
+            <a href="#contact" class="btn btn-primary">
+              Get in touch <i data-lucide="arrow-right" width="16" height="16"></i>
             </a>
           </div>
         </div>
-
         <div class="about-sidebar">
           <div class="info-card reveal">
             <h4>Affiliation</h4>
             <div class="info-list">
               <div class="info-item">
                 <i class="info-item-icon" data-lucide="building-2" width="16" height="16"></i>
-                <div>
-                  <strong>University of St. Gallen (HSG)</strong>
-                  PMA Program — Business Innovation
-                </div>
+                <div><strong>University of St. Gallen (HSG)</strong>RISE &mdash; Chair of Sustainability Management</div>
+              </div>
+              <div class="info-item">
+                <i class="info-item-icon" data-lucide="user" width="16" height="16"></i>
+                <div>Supervised by Prof. Dr. Judith Walls</div>
               </div>
               <div class="info-item">
                 <i class="info-item-icon" data-lucide="map-pin" width="16" height="16"></i>
-                <div>Zürich / St. Gallen, Switzerland</div>
+                <div>Z&uuml;rich / St. Gallen, Switzerland</div>
+              </div>
+              <div class="info-item">
+                <i class="info-item-icon" data-lucide="calendar" width="16" height="16"></i>
+                <div>PhD expected July 2030</div>
               </div>
             </div>
           </div>
-
           <div class="info-card reveal">
             <h4>Languages</h4>
             <div class="info-list">
-              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>English — Native</div></div>
-              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>German — Native</div></div>
-              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>Spanish — Fluent</div></div>
-              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>French — Professional</div></div>
-              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>Catalan — Conversational</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>English &mdash; Native</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>German &mdash; Native</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>French &mdash; B2</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>Spanish &mdash; B1</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>Catalan &mdash; B1</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="globe" width="16" height="16"></i><div>Dutch &mdash; A2</div></div>
             </div>
           </div>
-
           <div class="info-card reveal">
             <h4>Research Interests</h4>
             <div class="tag-cloud">
-              <span class="tag">Biodiversity</span>
               <span class="tag">GVC Governance</span>
               <span class="tag">TCE</span>
-              <span class="tag">TNFD</span>
+              <span class="tag">Biodiversity</span>
+              <span class="tag">Agroecology</span>
               <span class="tag">Horticulture</span>
               <span class="tag">Andalusia</span>
               <span class="tag">GIS</span>
               <span class="tag">Qualitative Methods</span>
+              <span class="tag">New Institutional Economics</span>
+              <span class="tag">Environmental Upgrading</span>
               <span class="tag">Sustainability Management</span>
-              <span class="tag">Nature-positive</span>
+            </div>
+          </div>
+          <div class="info-card reveal">
+            <h4>Professional Affiliations</h4>
+            <div class="info-list">
+              <div class="info-item"><i class="info-item-icon" data-lucide="users" width="16" height="16"></i><div>GRONEN</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="users" width="16" height="16"></i><div>PhD Sustainability Community</div></div>
+              <div class="info-item"><i class="info-item-icon" data-lucide="users" width="16" height="16"></i><div>Impact Scholar Community</div></div>
             </div>
           </div>
         </div>
@@ -737,49 +471,48 @@
     </div>
   </section>
 
-  <!-- ── PUBLICATIONS ── -->
+  <!-- PUBLICATIONS -->
   <section class="publications" id="publications">
     <div class="container">
       <p class="section-label reveal">Research Outputs</p>
       <h2 class="section-title reveal">Publications &amp; Working Papers</h2>
       <p class="section-subtitle reveal">
-        Papers in progress — updated as work advances toward submission.
-        See my CV for conference presentations and other outputs.
+        Peer-reviewed publications, contributed works, and papers currently in development.
       </p>
       <div class="pub-list">
         <div class="pub-card reveal">
-          <div class="pub-year">2025</div>
+          <div class="pub-year">2021</div>
           <div class="pub-content">
-            <h3>Environmental Upgrading in the Berries of Huelva Value Chain: Governance, Standards, and the Limits of Private Sustainability</h3>
-            <p class="pub-meta">Isabelle Bürger — <em>Working Paper · Under Development</em></p>
+            <h3>Rivers of the World &mdash; Contributed Cartography</h3>
+            <p class="pub-meta">In: Hudson, P. F. (Ed.). <em>Flooding and Management of Large Fluvial Lowlands: A Global Environmental Perspective.</em> Cambridge University Press.</p>
+            <div class="pub-tags">
+              <span class="pub-tag pub-tag--green">Book Chapter</span>
+              <span class="pub-tag pub-tag--gray">Cartography</span>
+              <span class="pub-tag pub-tag--gray">Published</span>
+            </div>
+          </div>
+        </div>
+        <div class="pub-card reveal">
+          <div class="pub-year">WP</div>
+          <div class="pub-content">
+            <h3>From Efficiency to Transformation? Multi-Stakeholder Initiatives and Environmental Upgrading in Huelva&apos;s Strawberry Sector</h3>
+            <p class="pub-meta">B&uuml;rger, I. K. A. &mdash; <em>Working Paper &middot; Under Development</em></p>
             <div class="pub-tags">
               <span class="pub-tag pub-tag--green">GVC Governance</span>
               <span class="pub-tag pub-tag--brown">Huelva</span>
-              <span class="pub-tag pub-tag--gray">Paper 1</span>
+              <span class="pub-tag pub-tag--gray">Working Paper</span>
             </div>
           </div>
         </div>
         <div class="pub-card reveal">
-          <div class="pub-year">TBD</div>
+          <div class="pub-year">WP</div>
           <div class="pub-content">
-            <h3>Transaction Costs, Governance Structures, and Biodiversity Outcomes in Horticultural Supply Chains</h3>
-            <p class="pub-meta">Isabelle Bürger — <em>Conceptual Paper · In Progress</em></p>
+            <h3>Internalizing Environmental Externalities: An Ecological Extension of Transaction Cost Theory</h3>
+            <p class="pub-meta">B&uuml;rger, I. K. A. &mdash; <em>Working Paper &middot; Under Development</em></p>
             <div class="pub-tags">
               <span class="pub-tag pub-tag--green">TCE</span>
-              <span class="pub-tag pub-tag--brown">Biodiversity</span>
-              <span class="pub-tag pub-tag--gray">Paper 2</span>
-            </div>
-          </div>
-        </div>
-        <div class="pub-card reveal">
-          <div class="pub-year">TBD</div>
-          <div class="pub-content">
-            <h3>Nature-Related Risk Assessment in Intensive Agriculture: Towards Operational Frameworks for TNFD Alignment</h3>
-            <p class="pub-meta">Isabelle Bürger — <em>Empirical Paper · Early Stage</em></p>
-            <div class="pub-tags">
-              <span class="pub-tag pub-tag--green">TNFD</span>
-              <span class="pub-tag pub-tag--brown">Risk Management</span>
-              <span class="pub-tag pub-tag--gray">Paper 3</span>
+              <span class="pub-tag pub-tag--brown">Theory</span>
+              <span class="pub-tag pub-tag--gray">Working Paper</span>
             </div>
           </div>
         </div>
@@ -789,25 +522,127 @@
 
   <div class="section-divider"></div>
 
-  <!-- ── WRITING ── -->
+  <!-- PRESENTATIONS -->
+  <section id="presentations">
+    <div class="container">
+      <p class="section-label reveal">Talks &amp; Presentations</p>
+      <h2 class="section-title reveal">Conference &amp; Invited Presentations</h2>
+      <div class="pres-list">
+        <div class="pres-item reveal">
+          <div class="pres-date"><strong>Dec</strong>2025</div>
+          <div class="pres-content">
+            <h3>&ldquo;Tensions in Multi-Stakeholder Environmental Governance: Sustainability Transitions in the Spanish-Swiss Strawberry Value Chain&rdquo;</h3>
+            <p>Managing Sustainability Tension for Change (MATCH) Final Workshop &mdash; Padua, Italy</p>
+            <span class="pres-tag pres-tag--conf">Conference</span>
+          </div>
+        </div>
+        <div class="pres-item reveal">
+          <div class="pres-date"><strong>Mar</strong>2025</div>
+          <div class="pres-content">
+            <h3>&ldquo;A Sustainable Strawberry Shortcut? Governance of Value Chain Stakeholders for Environmental Upgrading in Horticulture in Huelva, Spain&rdquo;</h3>
+            <p>Invited stakeholder presentation &mdash; Procurement &amp; Sustainability Departments, Migros Supermarket AG, Z&uuml;rich</p>
+            <span class="pres-tag pres-tag--inv">Invited</span>
+          </div>
+        </div>
+        <div class="pres-item reveal">
+          <div class="pres-date"><strong>Mar</strong>2025</div>
+          <div class="pres-content">
+            <h3>&ldquo;A Sustainable Strawberry Shortcut? Governance of Value Chain Stakeholders for Environmental Upgrading in Horticulture in Huelva, Spain&rdquo;</h3>
+            <p>SDG Event Poster Presentation &mdash; University of St. Gallen</p>
+            <span class="pres-tag pres-tag--conf">Poster</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHING -->
+  <section class="teaching" id="teaching">
+    <div class="container">
+      <p class="section-label reveal">Teaching</p>
+      <h2 class="section-title reveal">Teaching Experience</h2>
+      <p class="section-subtitle reveal">
+        Teaching across graduate, undergraduate, and executive education levels at HSG &mdash; centered on sustainability management and the business-biodiversity interface.
+      </p>
+      <div class="teaching-grid">
+        <div class="teaching-level reveal reveal-delay-1">
+          <div class="teaching-level-header">
+            <i data-lucide="graduation-cap" width="16" height="16" style="color:var(--color-primary)"></i>
+            <h3>Graduate Level</h3>
+          </div>
+          <div class="teaching-courses">
+            <div class="teaching-course">
+              <div class="teaching-course-role">Teaching Assistant</div>
+              <h4>Contextual Studies: Business, Biodiversity and People</h4>
+              <div class="teaching-course-meta">Spring 2026 &middot; University of St. Gallen</div>
+            </div>
+            <div class="teaching-course">
+              <div class="teaching-course-role">Co-Teaching Assistant</div>
+              <h4>Contextual Studies: Business, Biodiversity and People</h4>
+              <div class="teaching-course-meta">Spring 2025 &middot; University of St. Gallen</div>
+            </div>
+          </div>
+        </div>
+        <div class="teaching-level reveal reveal-delay-2">
+          <div class="teaching-level-header">
+            <i data-lucide="book-open" width="16" height="16" style="color:var(--color-primary)"></i>
+            <h3>Undergraduate Level</h3>
+          </div>
+          <div class="teaching-courses">
+            <div class="teaching-course">
+              <div class="teaching-course-role">Teaching Assistant</div>
+              <h4>Introduction to Sustainability Management</h4>
+              <div class="teaching-course-meta">Fall 2025 &middot; University of St. Gallen</div>
+            </div>
+            <div class="teaching-course">
+              <div class="teaching-course-role">Co-Teaching Assistant</div>
+              <h4>Introduction to Sustainability Management</h4>
+              <div class="teaching-course-meta">Fall 2024 &middot; University of St. Gallen</div>
+            </div>
+          </div>
+        </div>
+        <div class="teaching-level reveal reveal-delay-3">
+          <div class="teaching-level-header">
+            <i data-lucide="briefcase" width="16" height="16" style="color:var(--color-primary)"></i>
+            <h3>Executive Education</h3>
+          </div>
+          <div class="teaching-courses">
+            <div class="teaching-course">
+              <div class="teaching-course-role">Co-Teaching Assistant</div>
+              <h4>Women Back to Business &mdash; Sustainability</h4>
+              <div class="teaching-course-meta">Fall 2025 &middot; University of St. Gallen</div>
+            </div>
+            <div class="teaching-course">
+              <div class="teaching-course-role">Co-Teaching Assistant</div>
+              <h4>MBA Sustainability</h4>
+              <div class="teaching-course-meta">Fall 2024 &middot; University of St. Gallen</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- WRITING -->
   <section id="writing">
     <div class="container">
       <p class="section-label reveal">Public Writing</p>
       <h2 class="section-title reveal">Essays &amp; Blog</h2>
       <p class="section-subtitle reveal">
-        Writing for non-academic audiences on biodiversity, sustainability governance,
-        and the realities of doing a PhD. More coming soon.
+        Writing for non-academic audiences on biodiversity, value chain governance, and the realities of doing an interdisciplinary PhD. More coming soon.
       </p>
       <div class="writing-grid">
         <div class="writing-card reveal reveal-delay-1">
-          <div class="writing-card-header">🌿</div>
+          <div class="writing-card-header">🍓</div>
           <div class="writing-card-body">
             <div class="writing-card-cat">Biodiversity</div>
             <h3>Why Your Strawberries Have a Biodiversity Problem</h3>
-            <p>A look at how intensive horticulture in southern Spain sits at the intersection of global food demand and local ecological fragility — and why governance matters.</p>
+            <p>How intensive horticulture in southern Spain sits at the intersection of global food demand and local ecological fragility &mdash; and why governance is the missing piece.</p>
             <div class="writing-card-footer">
               <span>Coming soon</span>
-              <a href="#writing">Read →</a>
+              <a href="#writing">Read &rarr;</a>
             </div>
           </div>
         </div>
@@ -815,23 +650,23 @@
           <div class="writing-card-header">🔬</div>
           <div class="writing-card-body">
             <div class="writing-card-cat">PhD Life</div>
-            <h3>A PhD Knowledge Management System — Open Source</h3>
-            <p>How I organize five years of reading, research, writing, and teaching into a system that compounds rather than fragments.</p>
+            <h3>A PhD Knowledge Management System &mdash; Open Source</h3>
+            <p>How I organize five years of reading, research, writing, and teaching into a system that compounds rather than fragments. Free for anyone to use.</p>
             <div class="writing-card-footer">
               <span>Coming soon</span>
-              <a href="#opensource">See on GitHub →</a>
+              <a href="#opensource">See on GitHub &rarr;</a>
             </div>
           </div>
         </div>
         <div class="writing-card reveal reveal-delay-3">
-          <div class="writing-card-header">🏛️</div>
+          <div class="writing-card-header">🌍</div>
           <div class="writing-card-body">
-            <div class="writing-card-cat">Policy</div>
-            <h3>What TNFD Actually Means for Agricultural Supply Chains</h3>
-            <p>Unpacking the Taskforce on Nature-related Financial Disclosures for the sector where nature-related risks are most immediate and least understood.</p>
+            <div class="writing-card-cat">Governance</div>
+            <h3>What Multi-Stakeholder Initiatives Actually Do &mdash; and What They Don&apos;t</h3>
+            <p>A frank look at the limits and possibilities of voluntary sustainability initiatives in export agriculture, from the ground up.</p>
             <div class="writing-card-footer">
               <span>Coming soon</span>
-              <a href="#writing">Read →</a>
+              <a href="#writing">Read &rarr;</a>
             </div>
           </div>
         </div>
@@ -839,38 +674,29 @@
     </div>
   </section>
 
-  <!-- ── OPEN SOURCE ── -->
+  <!-- OPEN SOURCE -->
   <section class="opensource" id="opensource">
     <div class="container">
       <p class="section-label reveal">Open Source</p>
       <div class="os-card reveal">
         <div>
           <h3>PhD Knowledge Management System</h3>
-          <p>A complete, documented system for organizing a PhD — covering research, reading, writing, teaching, and administrative workflows. Built around Zotero, Obsidian, Atlas.ti, and Word. Free and open source under CC BY 4.0.</p>
+          <p>A complete, documented system for organizing a PhD &mdash; covering research, reading, writing, teaching, and administrative workflows. Built around Zotero, Obsidian, Atlas.ti, and Word. Free and open source under CC BY 4.0.</p>
           <div class="hero-actions">
-            <a href="https://github.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/Isabeekat" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
               <i data-lucide="github" width="16" height="16"></i>
               View on GitHub
             </a>
-            <a href="#" class="btn btn-secondary">
+            <a href="https://github.com/Isabeekat" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
               <i data-lucide="book-open" width="16" height="16"></i>
               Read the Docs
             </a>
           </div>
         </div>
         <div class="os-stats">
-          <div class="os-stat">
-            <span class="os-stat-n">7</span>
-            <span class="os-stat-label">Modules</span>
-          </div>
-          <div class="os-stat">
-            <span class="os-stat-n">5</span>
-            <span class="os-stat-label">Tools</span>
-          </div>
-          <div class="os-stat">
-            <span class="os-stat-n">CC</span>
-            <span class="os-stat-label">Open License</span>
-          </div>
+          <div class="os-stat"><span class="os-stat-n">7</span><span class="os-stat-label">Modules</span></div>
+          <div class="os-stat"><span class="os-stat-n">4</span><span class="os-stat-label">Tools</span></div>
+          <div class="os-stat"><span class="os-stat-n">CC</span><span class="os-stat-label">Open License</span></div>
         </div>
       </div>
     </div>
@@ -878,38 +704,33 @@
 
   <div class="section-divider"></div>
 
-  <!-- ── CONTACT ── -->
+  <!-- CONTACT -->
   <section id="contact">
     <div class="container">
       <div class="contact-inner">
         <div class="contact-text reveal">
           <p class="section-label">Contact</p>
           <h2>Get in Touch</h2>
-          <p>
-            I'm happy to connect with other researchers, practitioners working
-            on nature-related risk, journalists, or anyone interested in
-            biodiversity and supply chain governance. Reach out below.
-          </p>
+          <p>I welcome connections with researchers, practitioners working on nature and agriculture, journalists, and anyone curious about biodiversity and value chain governance.</p>
           <div class="contact-links">
             <a href="mailto:isabelle.buerger@unisg.ch" class="contact-link">
               <i class="contact-link-icon" data-lucide="mail" width="16" height="16"></i>
               isabelle.buerger@unisg.ch
             </a>
-            <a href="https://www.linkedin.com/in/" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/isabelle-k-a-buerger/" class="contact-link" target="_blank" rel="noopener noreferrer">
               <i class="contact-link-icon" data-lucide="linkedin" width="16" height="16"></i>
               LinkedIn
             </a>
-            <a href="https://github.com/" class="contact-link" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/Isabeekat" class="contact-link" target="_blank" rel="noopener noreferrer">
               <i class="contact-link-icon" data-lucide="github" width="16" height="16"></i>
-              GitHub
+              GitHub &mdash; Isabeekat
             </a>
             <a href="https://orcid.org/" class="contact-link" target="_blank" rel="noopener noreferrer">
               <i class="contact-link-icon" data-lucide="badge-check" width="16" height="16"></i>
-              ORCID
+              ORCID &mdash; add your ID
             </a>
           </div>
         </div>
-
         <form class="contact-form reveal reveal-delay-1" onsubmit="handleSubmit(event)">
           <div class="form-group">
             <label for="name">Name</label>
@@ -923,34 +744,33 @@
             <label for="message">Message</label>
             <textarea id="message" placeholder="What would you like to discuss?" required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
-            Send Message
-            <i data-lucide="send" width="15" height="15"></i>
+          <button type="submit" class="btn btn-primary" style="align-self:flex-start">
+            Send Message <i data-lucide="send" width="15" height="15"></i>
           </button>
-          <p id="form-msg" style="font-size:var(--text-sm);color:var(--color-primary);display:none;">
-            ✓ Message sent — I'll be in touch soon.
+          <p id="form-msg" style="font-size:var(--text-sm);color:var(--color-primary);display:none">
+            &#10003; Message sent &mdash; I&apos;ll be in touch soon.
           </p>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- ── FOOTER ── -->
+  <!-- FOOTER -->
   <footer>
     <div class="container footer-inner">
-      <span class="footer-logo">Isabelle Bürger</span>
+      <span class="footer-logo">Isabelle B&uuml;rger</span>
       <ul class="footer-links">
         <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
         <li><a href="#writing">Writing</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <span class="footer-copy">© 2026 · Zürich, Switzerland</span>
+      <span class="footer-copy">&copy; 2026 &middot; Z&uuml;rich, Switzerland</span>
     </div>
   </footer>
 
   <script>
-    // Init icons
     lucide.createIcons();
 
     // Dark mode
@@ -971,33 +791,25 @@
     // Mobile menu
     const mobileToggle = document.getElementById('mobileToggle');
     const mobileMenu = document.getElementById('mobileMenu');
-    mobileToggle.addEventListener('click', () => {
-      mobileMenu.classList.toggle('open');
-    });
-    mobileMenu.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => mobileMenu.classList.remove('open'));
-    });
+    mobileToggle.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
 
     // Scroll reveal
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-    }, { threshold: 0.12 });
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); }});
+    }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Active nav on scroll
+    // Active nav
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-links a');
     window.addEventListener('scroll', () => {
       let current = '';
-      sections.forEach(s => {
-        if (window.scrollY >= s.offsetTop - 120) current = s.id;
-      });
-      navLinks.forEach(a => {
-        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
-      });
+      sections.forEach(s => { if(window.scrollY >= s.offsetTop - 120) current = s.id; });
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
     }, { passive: true });
 
-    // Contact form (demo)
+    // Contact form
     function handleSubmit(e) {
       e.preventDefault();
       document.getElementById('form-msg').style.display = 'block';
